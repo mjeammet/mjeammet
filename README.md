@@ -4,20 +4,11 @@ I'm a web developer from France !
 
 **About me**
 
-- 💼 Currently working as a Python web developer @DINUM, hoping to improve public services, with the guidance of my fellow betagouvers. Love it !
+- 💼 Currently working as a Python web developer @DINUM, hoping to improve public services one PR at a time. Love it !
 
 - 🎲 I'm crazy about roleplaying games ! Yes, Dungeons & Dragons, exactly ! It's an amazingly creative hobby, and I'm looking forward to building apps for our community ♥️
 
-- 📫 You can reach me @maruey@pouet.chapril.org
-
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height='160' align="center" src="https://github-readme-stats.vercel.app/api?username=mjeammet&show_icons=true&theme=gruvbox&count_private=true" />
-</a>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height='160' align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mjeammet&layout=compact&langs_count=6&theme=gruvbox" />
-</a>
-
-Cool stat boxes by [Anurag Hazra](https://github.com/anuraghazra/github-readme-stats)
+- 📫 You can reach me on Mastodon @maruey@pouet.chapril.org
 
 <!---
 mjeammet/mjeammet is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
