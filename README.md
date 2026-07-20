@@ -2,7 +2,9 @@
 
 **About me**
 
-- 💼 Web developer and civil servant at [@numerique_gouv](https://github.com/numerique-gouv), hoping to improve public services one PR at a time ! It means code of course but also administrating a Mastodon instance dedicated to French institutions, exploring open source alternatives for the last remaining close source tools we have or pushing [open data policy at @suitenumerique](https://stats.beta.numerique.gouv.fr/).
+- 💼 Web developer and civil servant at [@numerique_gouv](https://github.com/numerique-gouv), hoping to improve public services one PR at a time ! It means code of course but also
+  - administrating a [Mastodon instance dedicated to French institutions](https://social.numerique.gouv.fr)
+  - pushing [open data policy at @suitenumerique](https://stats.beta.numerique.gouv.fr/).
 
 - 🎲 I also like to code for fun, self-host services and help friends and family reclaim their data. You can check my personal projects on [codeberg](https://codeberg.org/maruey) (after some cleanup on my end) ♥️
 
